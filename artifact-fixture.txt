@@ -1,0 +1,1 @@
+Controlled artifact feature test. No external targets or secrets.
